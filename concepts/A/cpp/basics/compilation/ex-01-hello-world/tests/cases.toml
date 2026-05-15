@@ -1,0 +1,4 @@
+[[cases]]
+name = "basic"
+args = []
+expected_exit_code = 0

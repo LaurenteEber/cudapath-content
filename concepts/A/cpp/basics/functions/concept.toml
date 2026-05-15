@@ -1,0 +1,9 @@
+id = "cpp.basics.functions"
+stage = "A"
+title = "C++ Functions and Lambdas"
+summary = "Declarations vs definitions, pass-by-value vs pass-by-reference, lambdas, and capture lists."
+tags = ["cpp", "functions", "lambdas"]
+depends_on = ["cpp.basics.pointers"]
+mastery_threshold = 75
+is_exam = false
+quiz = false

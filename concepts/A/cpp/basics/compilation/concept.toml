@@ -1,0 +1,9 @@
+id = "cpp.basics.compilation"
+stage = "A"
+title = "C++ Compilation"
+summary = "How g++ transforms source files into a running binary through four phases: preprocessing, compilation, assembly, and linking."
+tags = ["cpp", "toolchain", "g++"]
+depends_on = []
+mastery_threshold = 75
+is_exam = false
+quiz = false

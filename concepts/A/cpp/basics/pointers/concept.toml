@@ -1,0 +1,9 @@
+id = "cpp.basics.pointers"
+stage = "A"
+title = "C++ Pointers"
+summary = "Address-of, dereference, nullptr, and the difference between pointers and references."
+tags = ["cpp", "pointers", "memory"]
+depends_on = ["cpp.basics.compilation"]
+mastery_threshold = 75
+is_exam = false
+quiz = false
