@@ -1,0 +1,15 @@
+schema_version = 1
+content_version = "0.1.0"
+
+[[stages]]
+id = "A"
+title = "C++ Foundations"
+
+# DAG edges: A2 depends on A1, A3 depends on A2
+[[edges]]
+from = "cpp.basics.pointers"
+to = "cpp.basics.compilation"
+
+[[edges]]
+from = "cpp.basics.functions"
+to = "cpp.basics.pointers"
